@@ -1,0 +1,254 @@
+.auth-screen {
+  --background: #ffffff;
+  --surface: #ffffff;
+  --soft-surface: #f7f9f9;
+  --text: #0f1419;
+  --muted: #657786;
+  --border: #eff3f4;
+  --hover: #f1f3f5;
+  --blue: #1d9bf0;
+  --danger: #f4212e;
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 20px 48px;
+  background: var(--background);
+  color: var(--text);
+}
+
+.auth-screen.dark-mode {
+  --background: #15202b;
+  --surface: #15202b;
+  --soft-surface: #1e2b38;
+  --text: #f7f9f9;
+  --muted: #9caab5;
+  --border: #38444d;
+  --hover: #273340;
+  --blue: #1d9bf0;
+  --danger: #f4212e;
+}
+
+.auth-topbar,
+.auth-panel {
+  width: min(460px, 100%);
+}
+
+.auth-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.auth-back,
+.auth-theme,
+.auth-link,
+.auth-home-link,
+.auth-reveal {
+  border: none;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.auth-back,
+.auth-theme {
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-weight: 700;
+}
+
+.auth-back {
+  font-size: 15px;
+}
+
+.auth-theme {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.auth-back:hover,
+.auth-theme:hover,
+.auth-reveal:hover,
+.auth-home-link:hover {
+  background: var(--hover);
+}
+
+.auth-panel {
+  margin-top: 28px;
+}
+
+.auth-logo {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 20px;
+}
+
+.auth-panel h1 {
+  margin: 0 0 8px;
+  font-size: 31px;
+  line-height: 1.2;
+}
+
+.auth-lead {
+  margin: 0 0 24px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.auth-field label {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.auth-input-wrap {
+  position: relative;
+}
+
+.auth-field input {
+  width: 100%;
+  height: 54px;
+  padding: 0 16px;
+  border: 1px solid #cfd9de;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text);
+  font-size: 16px;
+}
+
+.auth-screen.dark-mode .auth-field input {
+  border-color: var(--border);
+}
+
+.auth-field input:focus {
+  outline: none;
+  border-color: var(--blue);
+  box-shadow: 0 0 0 1px var(--blue);
+}
+
+.auth-input-wrap:has(.auth-reveal) input {
+  padding-right: 76px;
+}
+
+.auth-reveal {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  border-radius: 999px;
+  padding: 6px 10px;
+  color: var(--blue);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.auth-field.has-error input {
+  border-color: var(--danger);
+}
+
+.auth-field.has-error input:focus {
+  box-shadow: 0 0 0 1px var(--danger);
+}
+
+.auth-error,
+.auth-summary {
+  margin: 0;
+  color: var(--danger);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.auth-submit {
+  width: 100%;
+  margin-top: 4px;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 999px;
+  background: var(--blue);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-submit:hover {
+  background: #1685cc;
+}
+
+.auth-switch {
+  margin: 22px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.auth-link {
+  padding: 0;
+  color: var(--blue);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+}
+
+.auth-disclaimer {
+  margin: 22px 0 0;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--soft-surface);
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.auth-home-link {
+  display: block;
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.auth-screen button:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+@media (max-width: 560px) {
+  .auth-screen {
+    padding: 12px 16px 36px;
+  }
+
+  .auth-panel {
+    margin-top: 16px;
+  }
+
+  .auth-panel h1 {
+    font-size: 26px;
+  }
+
+  .auth-back {
+    padding-left: 4px;
+    font-size: 14px;
+  }
+}

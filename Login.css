@@ -1,0 +1,111 @@
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000;
+  padding: 20px;
+  color: #fff;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: #16181c;
+  border: 1px solid #333639;
+  border-radius: 20px;
+  padding: 35px;
+}
+
+.login-back {
+  background: transparent;
+  border: none;
+  color: #1d9bf0;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.login-logo {
+  font-size: 45px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.login-card h1 {
+  text-align: center;
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.login-subtitle {
+  text-align: center;
+  color: #aab0b6;
+  margin-bottom: 25px;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-card input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #536471;
+  background: #000;
+  color: #fff;
+  font-size: 15px;
+  outline: none;
+}
+
+.login-card input:focus {
+  border-color: #1d9bf0;
+}
+
+.login-submit {
+  background: #fff;
+  color: #000;
+  border: none;
+  border-radius: 25px;
+  padding: 14px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-submit:hover {
+  background: #d7dbdc;
+}
+
+.login-error {
+  color: #ff6b6b;
+  font-size: 13px;
+}
+
+.login-switch {
+  text-align: center;
+  color: #aab0b6;
+  margin-top: 25px;
+  font-size: 14px;
+}
+
+.login-switch button {
+  color: #1d9bf0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 25px 20px;
+  }
+}
